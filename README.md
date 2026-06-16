@@ -13,13 +13,12 @@ backend tooling around them.
 ## 🌱 Open-source contributions
 
 - **[memeradar](https://github.com/Lecoeurdelest/memeradar)** — expanded the KYM dataset (merged)
-- **[arively](https://github.com/Arively/arively)** — set up CI/CD (merged)
 
 ## 🛠️ Other projects
 
 - **[esp32-airhub](https://github.com/duy0699cat/esp32-airhub)** — ESP32 indoor air-quality monitor
   (MQ135 + DHT11) publishing to ThingSpeak, with a FreeRTOS version (SPIFFS buffering, NTP sync).
-- **[truffle-dapp](https://github.com/duy0699cat/truffle-dapp)** — Ethereum smart-contract dApp (Solidity + web frontend).
+- **[truffle-dapp](https://github.com/duy0699cat/truffle-dapp)** — Ethereum smart-contract dApp with a web frontend.
 
 ## 💼 At work
 
@@ -30,7 +29,7 @@ voice-capable service bot and automation pipelines.
 ## 🧰 Tech
 
 `Python` · `FastAPI` · `Asyncio` · `LangGraph` · `RAG` · `Azure AI Foundry` · `Docker` ·
-`PostgreSQL` · `JavaScript` · `Solidity`
+`PostgreSQL` · `JavaScript`
 
 ## 📫 Connect
 
