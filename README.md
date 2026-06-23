@@ -6,9 +6,11 @@ backend tooling around them.
 ## 🔭 Featured project
 
 - **[worldquant-brain-mcp](https://github.com/duy0699cat/worldquant-brain-mcp)** — a Python
-  [MCP](https://modelcontextprotocol.io) server that automates WorldQuant BRAIN alpha-research
-  workflows: async API client, batch-simulation lab, seed-expression mutation, and an AST-based
-  expression parser with novelty/duplicate detection.
+  [MCP](https://modelcontextprotocol.io) server + multi-agent pipeline that automates WorldQuant
+  BRAIN alpha research: async API client, batch-simulation lab, AST-based expression parser with
+  novelty/duplicate detection, and an "advisor" guardrail layer (self-correlation checks, review
+  gates, run-mode safety) so LLM agents propose and mutate expressions without submitting garbage.
+  This pipeline drove my BRAIN account to **Gold** tier.
 
 ## 🌱 Open-source contributions
 
@@ -34,4 +36,4 @@ voice-capable service bot and automation pipelines.
 ## 📫 Connect
 
 - LinkedIn: [ngo-tu-duy](https://www.linkedin.com/in/ngo-tu-duy/)
-- WorldQuant BRAIN: Bronze (User ID `TN52660`)
+- WorldQuant BRAIN: Gold (User ID `TN52660`)
